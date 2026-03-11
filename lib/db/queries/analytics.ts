@@ -11,7 +11,7 @@ export function getAnalytics(opts?: { role?: Role; periodDays?: number }): Analy
   const settings = db.prepare('SELECT streak_current, streak_longest, last_activity_date FROM user_settings WHERE id = 1').get() as Record<string, unknown>;
 
   // Coverage per role
-  const roles: Role[] = ['PM', 'TPM', 'SWE'];
+  const roles: Role[] = ['PM', 'TPM', 'SWE', 'FSB'];
   const coverage = {} as AnalyticsData['coverage'];
   for (const role of roles) {
     const total = (db.prepare('SELECT COUNT(*) as c FROM topics WHERE role = ?').get(role) as { c: number }).c;

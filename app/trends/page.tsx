@@ -7,6 +7,7 @@ import { Input } from '@/components/ui/input';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
 import { MarkdownRenderer } from '@/components/shared/MarkdownRenderer';
 import { RoleBadge } from '@/components/shared/RoleBadge';
+import { ROLE_LABELS } from '@/lib/constants/categories';
 import type { Role } from '@/lib/db/types';
 import { Loader2, TrendingUp, RefreshCw } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
@@ -67,9 +68,9 @@ export default function TrendsPage() {
             </SelectTrigger>
             <SelectContent>
               <SelectItem value="all">All Roles</SelectItem>
-              <SelectItem value="PM">PM</SelectItem>
-              <SelectItem value="TPM">TPM</SelectItem>
-              <SelectItem value="SWE">SWE</SelectItem>
+              {(Object.entries(ROLE_LABELS) as [Role, string][]).map(([value, label]) => (
+                <SelectItem key={value} value={value}>{value} – {label}</SelectItem>
+              ))}
             </SelectContent>
           </Select>
 

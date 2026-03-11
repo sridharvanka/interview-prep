@@ -1,4 +1,4 @@
-export type Role = 'PM' | 'TPM' | 'SWE';
+export type Role = 'PM' | 'TPM' | 'SWE' | 'FSB';
 export type Quality = 0 | 1 | 2 | 3 | 4 | 5;
 export type Difficulty = 'easy' | 'medium' | 'hard';
 export type SessionType = 'review' | 'quiz' | 'study';

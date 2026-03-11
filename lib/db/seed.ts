@@ -241,6 +241,119 @@ const SEED_TOPICS: SeedTopic[] = [
     role: 'SWE', category: 'fundamentals', difficulty: 'hard',
     tags: ['concurrency', 'threads', 'mutex', 'async'],
   },
+
+  // ============ FSB: AI Tools & Fluency ============
+  // The Full Stack Builder role (coined by LinkedIn CPO Tomer Cohen) describes someone who takes an
+  // idea from concept to launch by combining coding, design, and product thinking — augmented by AI.
+  // Similar variants: Microsoft "Member of Technical Staff – Full Stack SWE" (Copilot team),
+  // Meta "AI Builder" (PMs & engineers using AI coding agents), Amazon SDE with GenAI fluency,
+  // Google AI/ML engineers with full product lifecycle ownership, and the "Full-Stack AI Generalist"
+  // at startups. The five non-automatable skills per Cohen: Vision, Empathy, Communication,
+  // Creativity, and Judgment.
+  {
+    title: 'Prompting & AI Agent Orchestration',
+    description: 'How to effectively direct AI coding agents (Claude Code, Cursor, GitHub Copilot) to build features rapidly. Covers prompt design, task decomposition, output evaluation, and knowing when to accept vs. rewrite AI-generated code. Key for Microsoft Copilot team "Member of Technical Staff" and LinkedIn Full Stack Builder roles.',
+    role: 'FSB', category: 'ai_fluency', difficulty: 'medium',
+    tags: ['prompting', 'agents', 'Claude-Code', 'Cursor', 'Copilot'],
+  },
+  {
+    title: 'LLM Evaluation & Quality Gates',
+    description: 'How to assess LLM output quality in production: golden test sets, human evals, model-based grading (LLM-as-judge), latency/cost trade-offs, and regression prevention. Critical for any role building AI-native products at scale — emphasized in Microsoft Copilot and Amazon GenAI platform roles.',
+    role: 'FSB', category: 'ai_fluency', difficulty: 'hard',
+    tags: ['LLM', 'evaluation', 'evals', 'quality', 'production'],
+  },
+  {
+    title: 'AI-Assisted Prototyping Workflow',
+    description: '"Vibe coding" patterns for builders: translating an idea into a deployed prototype using AI tools, iterating in real time, knowing when to accept scaffolded code vs. when to refactor. Covers tool selection, prompt-to-code pipelines, and demonstrating builder velocity in interviews.',
+    role: 'FSB', category: 'ai_fluency', difficulty: 'easy',
+    tags: ['prototyping', 'vibe-coding', 'rapid-iteration', 'workflow'],
+  },
+  {
+    title: 'Context Window Management & RAG Basics',
+    description: 'Practical knowledge of context windows, token limits, chunking strategies, and retrieval-augmented generation (RAG) for apps that need to work with large docs or knowledge bases. Expected background knowledge for AI product engineers at Google, Meta, and Microsoft.',
+    role: 'FSB', category: 'ai_fluency', difficulty: 'medium',
+    tags: ['RAG', 'context-window', 'embeddings', 'retrieval'],
+  },
+
+  // ============ FSB: Idea to Launch ============
+  {
+    title: 'From PRD to Working Prototype',
+    description: 'Translating a product requirements document into a working software artifact with AI assistance. Covers scope tightening, tech stack selection, iterative shipping, and how to compress the traditional design → build → review cycle from weeks to days.',
+    role: 'FSB', category: 'product_to_code', difficulty: 'medium',
+    tags: ['PRD', 'prototyping', 'scope', 'shipping'],
+  },
+  {
+    title: 'Full-Cycle Feature Ownership',
+    description: 'The builder mindset: owning a feature from user research → design → build → instrument → iterate, without handing off to separate functions. Core to LinkedIn\'s Full Stack Builder program and Meta\'s expectation that AI builders replace the "conveyor belt" between PM, design, and eng.',
+    role: 'FSB', category: 'product_to_code', difficulty: 'medium',
+    tags: ['ownership', 'full-cycle', 'feature', 'builder-mindset'],
+  },
+  {
+    title: 'Rapid Experimentation & Instrumentation',
+    description: 'How to run product experiments as a builder: feature flags, A/B testing setup, embedding basic analytics (event tracking, funnels), and using data to iterate fast. Expected in Amazon\'s "builder" SDE roles and LinkedIn\'s Full Stack Builder program.',
+    role: 'FSB', category: 'product_to_code', difficulty: 'medium',
+    tags: ['experimentation', 'A/B-testing', 'feature-flags', 'analytics'],
+  },
+  {
+    title: 'Scope & Simplicity: Shipping the 80% Solution',
+    description: 'Builder judgment on cutting scope without cutting quality. How to identify the smallest shippable unit, avoid gold-plating, negotiate with stakeholders, and articulate why simplicity is a feature — a key skill LinkedIn, Microsoft, and AI startups test for in builder interviews.',
+    role: 'FSB', category: 'product_to_code', difficulty: 'easy',
+    tags: ['scope', 'MVP', 'simplicity', 'judgment', 'tradeoffs'],
+  },
+
+  // ============ FSB: AI-Native Architecture ============
+  {
+    title: 'AI-Native Application Architecture',
+    description: 'Designing apps with LLMs at the core: RAG pipelines, vector stores, agent frameworks (LangChain, LlamaIndex), tool use, streaming responses, and latency management. The system design equivalent for Full Stack Builders — emphasized at Microsoft (Copilot), Google (Gemini products), and AI-native startups.',
+    role: 'FSB', category: 'system_design', difficulty: 'hard',
+    tags: ['architecture', 'LLM', 'RAG', 'agents', 'vector-store'],
+  },
+  {
+    title: 'API Design for Builder-Led Products',
+    description: 'REST vs GraphQL, API-first development, versioning strategies, and how to design APIs that survive rapid builder iteration. Covers webhook patterns, streaming APIs (SSE vs WebSocket), and how Microsoft\'s "Member of Technical Staff" roles expect full-stack ownership of API contracts.',
+    role: 'FSB', category: 'system_design', difficulty: 'medium',
+    tags: ['API', 'REST', 'GraphQL', 'versioning', 'streaming'],
+  },
+  {
+    title: 'Deployment & Observability for Builders',
+    description: 'Getting a builder-created app to production: containerization basics (Docker), serverless deployments (Vercel, AWS Lambda), environment management, logging, and basic alerting. Amazon and Microsoft expect SDEs and MTS candidates to own full deployment pipelines.',
+    role: 'FSB', category: 'system_design', difficulty: 'medium',
+    tags: ['deployment', 'Docker', 'serverless', 'observability', 'logging'],
+  },
+
+  // ============ FSB: UX & Design Craft ============
+  {
+    title: 'UX Thinking for Builders',
+    description: 'Applying design thinking without being a designer: user journeys, Jobs-to-be-Done, wireframing with AI (v0, Figma AI), and the design systems era (shadcn/ui, Tailwind). LinkedIn\'s Full Stack Builder vision and Meta\'s AI builder program both require builders to internalize user empathy as a non-automatable skill.',
+    role: 'FSB', category: 'ux_and_craft', difficulty: 'easy',
+    tags: ['UX', 'design-thinking', 'JTBD', 'wireframing', 'user-empathy'],
+  },
+  {
+    title: 'Shipping Polished Interfaces Fast',
+    description: 'Leveraging component libraries (shadcn/ui, Radix, MUI) and AI-generated UI (v0, Lovable, Bolt) to ship quality interfaces without a dedicated designer. Knowing when "good enough" is right vs. when craft matters — and how to discuss UI decisions in interviews.',
+    role: 'FSB', category: 'ux_and_craft', difficulty: 'medium',
+    tags: ['UI', 'component-libraries', 'shadcn', 'Tailwind', 'AI-UI'],
+  },
+
+  // ============ FSB: Behavioral & Vision ============
+  {
+    title: 'Articulating Your Builder Vision',
+    description: 'How to communicate the "why" behind what you\'re building in interviews. Product storytelling for builders: connecting user pain → insight → solution → impact. LinkedIn\'s Tomer Cohen identifies Vision as the #1 non-automatable skill — interviewers at LinkedIn, Microsoft, and Meta probe this directly.',
+    role: 'FSB', category: 'behavioral', difficulty: 'medium',
+    tags: ['vision', 'storytelling', 'product-thinking', 'STAR', 'impact'],
+  },
+  {
+    title: 'Builder Judgment: Ship vs. Refactor',
+    description: 'Demonstrating the technical and product judgment that separates senior builders from juniors: when to accumulate technical debt for speed, when to refactor, and how to communicate trade-offs to stakeholders. Cohen\'s research found top performers benefit most from AI — because judgment amplifies leverage.',
+    role: 'FSB', category: 'behavioral', difficulty: 'hard',
+    tags: ['judgment', 'technical-debt', 'trade-offs', 'seniority'],
+  },
+  {
+    title: 'Collaborating Without Handoffs',
+    description: 'How Full Stack Builders work with PMs, designers, data scientists, and platform engineers. Async communication patterns, lightweight documentation, reducing review bottlenecks, and demonstrating cross-functional ownership. Key for LinkedIn, Meta, and Amazon builder roles where multi-functional output is expected.',
+    role: 'FSB', category: 'behavioral', difficulty: 'medium',
+    tags: ['collaboration', 'async', 'cross-functional', 'documentation'],
+  },
 ];
 
 export function runSeedIfNeeded(db: Database.Database): void {

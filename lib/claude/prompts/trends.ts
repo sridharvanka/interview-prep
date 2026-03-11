@@ -5,9 +5,10 @@ export function buildTrendsPrompt(opts: {
   topicArea?: string;
 }): string {
   const roleLabel = opts.role === 'all'
-    ? 'Product Manager, Technical Program Manager, and Software Engineer'
+    ? 'Product Manager, Technical Program Manager, Software Engineer, and Full Stack Builder'
     : opts.role === 'PM' ? 'Product Manager'
     : opts.role === 'TPM' ? 'Technical Program Manager'
+    : opts.role === 'FSB' ? 'Full Stack Builder (an AI-era role that combines product thinking, design, and coding to take ideas from concept to launch — as pioneered by LinkedIn and adopted in various forms at Microsoft, Meta, Amazon, and Google)'
     : 'Software Engineer';
 
   return `Research and summarize the latest developments and trends relevant to ${roleLabel} interview candidates in ${new Date().getFullYear()}.

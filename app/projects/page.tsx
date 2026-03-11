@@ -6,7 +6,7 @@ import { Button } from '@/components/ui/button';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
 import { MarkdownRenderer } from '@/components/shared/MarkdownRenderer';
 import { RoleBadge } from '@/components/shared/RoleBadge';
-import { ROLE_CATEGORIES } from '@/lib/constants/categories';
+import { ROLE_CATEGORIES, ROLE_LABELS } from '@/lib/constants/categories';
 import type { Role } from '@/lib/db/types';
 import { Loader2, Sparkles, Bookmark, BookmarkCheck, Play } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
@@ -96,9 +96,9 @@ export default function ProjectsPage() {
               <SelectValue />
             </SelectTrigger>
             <SelectContent>
-              <SelectItem value="PM">PM</SelectItem>
-              <SelectItem value="TPM">TPM</SelectItem>
-              <SelectItem value="SWE">SWE</SelectItem>
+              {(Object.entries(ROLE_LABELS) as [Role, string][]).map(([value, label]) => (
+                <SelectItem key={value} value={value}>{value} – {label}</SelectItem>
+              ))}
             </SelectContent>
           </Select>
 

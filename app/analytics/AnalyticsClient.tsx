@@ -13,7 +13,7 @@ interface Props {
 }
 
 export function AnalyticsClient({ analytics, settings }: Props) {
-  const roles: Role[] = ['PM', 'TPM', 'SWE'];
+  const roles: Role[] = ['PM', 'TPM', 'SWE', 'FSB'];
 
   return (
     <div className="space-y-6">

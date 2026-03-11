@@ -25,7 +25,7 @@ export function DashboardClient({ dueReviews, upcoming, analytics, settings, tot
     return next <= new Date();
   });
 
-  const roles = ['PM', 'TPM', 'SWE'] as const;
+  const roles = ['PM', 'TPM', 'SWE', 'FSB'] as const;
 
   return (
     <div className="space-y-6">

@@ -7,7 +7,7 @@ import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
-import { ROLE_CATEGORIES } from '@/lib/constants/categories';
+import { ROLE_CATEGORIES, ROLE_LABELS } from '@/lib/constants/categories';
 import type { Role } from '@/lib/db/types';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Loader2 } from 'lucide-react';
@@ -81,9 +81,9 @@ export default function NewTopicPage() {
                       <SelectValue />
                     </SelectTrigger>
                     <SelectContent>
-                      <SelectItem value="PM">Product Manager</SelectItem>
-                      <SelectItem value="TPM">Technical Program Manager</SelectItem>
-                      <SelectItem value="SWE">Software Engineer</SelectItem>
+                      {(Object.entries(ROLE_LABELS) as [Role, string][]).map(([value, label]) => (
+                        <SelectItem key={value} value={value}>{label}</SelectItem>
+                      ))}
                     </SelectContent>
                   </Select>
                 </div>

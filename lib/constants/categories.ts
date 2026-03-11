@@ -22,6 +22,13 @@ export const ROLE_CATEGORIES: Record<Role, { value: string; label: string; descr
     { value: 'behavioral', label: 'Behavioral', description: 'Conflict, impact, growth mindset' },
     { value: 'fundamentals', label: 'CS Fundamentals', description: 'OS, networking, databases, concurrency' },
   ],
+  FSB: [
+    { value: 'ai_fluency', label: 'AI Tools & Fluency', description: 'AI-assisted coding, agent orchestration, LLM evaluation' },
+    { value: 'product_to_code', label: 'Idea to Launch', description: 'Full-cycle ownership from concept to shipped product' },
+    { value: 'system_design', label: 'AI-Native Architecture', description: 'Designing systems with LLMs, APIs, and deployment at the core' },
+    { value: 'ux_and_craft', label: 'UX & Design Craft', description: 'User experience thinking, interface design, design systems' },
+    { value: 'behavioral', label: 'Behavioral & Vision', description: 'Judgment, creativity, communication, builder mindset' },
+  ],
 };
 
 export const ALL_CATEGORIES = Object.values(ROLE_CATEGORIES).flat();
@@ -30,12 +37,14 @@ export const ROLE_LABELS: Record<Role, string> = {
   PM: 'Product Manager',
   TPM: 'Technical Program Manager',
   SWE: 'Software Engineer',
+  FSB: 'Full Stack Builder',
 };
 
 export const ROLE_COLORS: Record<Role, { bg: string; text: string; border: string }> = {
   PM: { bg: 'bg-blue-50', text: 'text-blue-700', border: 'border-blue-200' },
   TPM: { bg: 'bg-purple-50', text: 'text-purple-700', border: 'border-purple-200' },
   SWE: { bg: 'bg-green-50', text: 'text-green-700', border: 'border-green-200' },
+  FSB: { bg: 'bg-orange-50', text: 'text-orange-700', border: 'border-orange-200' },
 };
 
 export const DIFFICULTY_LABELS = {
